@@ -1,6 +1,19 @@
 ![GitHub Banner](/banner.png?raw=true)
-<h1 align="center">Vierra Digital LLC</h1>
-<p align="center">Increase lead conversions and double your monthly profits. Stop wasting time and money on faulty and ineffective ad campaigns or attempting in-house marketing. Make your ad budget count by scaling your business and filling your calendar.</p>
-<p align="center">At Vierra Digital, we use case-study-proven results-based services to produce millions of dollars in return on ad spending and marketing budgets. We optimize your spending and cut inefficient formalities you pay for by going to a standard marketing agency. We work closely with each of our clients, hand-selecting from a long waitlist of companies looking to stop wasting time with inefficient sales tricks and depleting marketing ad spending.
+
+<h1 align="center">Vierra Digital</h1>
+
+Vierra Digital is a results-based growth partner for businesses that want to increase lead conversions and double their monthly profits without wasting time and money on faulty ad campaigns or stretched-thin in-house marketing.
+
+We use case-study-proven, results-driven services to produce millions of dollars in return on ad spend and marketing budgets. We optimize your spending, cut the inefficient formalities you pay for at a standard agency, and make every dollar of your ad budget count by scaling your business and filling your calendar.
+
+We work closely with each client, hand-selecting from a long waitlist of companies ready to stop wasting time on ineffective sales tricks and depleting ad spend.
+
 <p align="center">Act now by upgrading your true business potential</p>
+
 <p align="center">https://vierradev.com</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/company/vierra/"><img src="https://img.shields.io/badge/LinkedIn-701CC0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:alex@vierradev.com"><img src="https://img.shields.io/badge/Email-701CC0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://vierradev.com"><img src="https://img.shields.io/badge/Website-701CC0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+</p>
