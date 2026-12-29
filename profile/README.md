@@ -15,5 +15,8 @@ We work closely with each client, hand-selecting from a long waitlist of compani
 <p align="center">
   <a href="https://www.linkedin.com/company/vierra/"><img src="https://img.shields.io/badge/LinkedIn-701CC0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:alex@vierradev.com"><img src="https://img.shields.io/badge/Email-701CC0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.facebook.com/vierradigital"><img src="https://img.shields.io/badge/Facebook-701CC0?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://www.instagram.com/vierra.digital/"><img src="https://img.shields.io/badge/Instagram-701CC0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.youtube.com/@vierradigital"><img src="https://img.shields.io/badge/YouTube-701CC0?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://vierradev.com"><img src="https://img.shields.io/badge/Website-701CC0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 </p>
